@@ -4,13 +4,6 @@ title: upcoming
 permalink: /upcoming/
 ---
 
-<h2><a href="https://www.tickettailor.com/events/kingscollegelondoncentrefordigitalculture/2514502">⚇ Drawing Your Own Maps @ King's College London ⚇</a></h2>
-<p><b>Location: King's College London, Strand Campus, REACH Space, London</b></p>
-<p><b>Date: 4th December</b></p>
-<p> I'll be working with Yanni Loukissas, Jonathan W.Y. Gray, Georgia Panagiotidou and more to run a mapping workshop based off Yanni's work!
-</p>
-<br>
-
 <h2><a href="https://www.are.na/editorial/introducing-the-are-na-annual-vol-8">⚇ ESSAY @ ARE.NA ANNUAL VOL 8 ⚇</a></h2>
 <p><b>Location: <a href="https://store.are.na/products/are-na-annual-vol-8-score?variant=68385378828439">store.are.na</a>, Online</b></p>
 <p><b>Date: 11th December</b></p>
@@ -34,6 +27,13 @@ permalink: /upcoming/
 
 <p>__________</p>
 <p><h2><b>ARCHIVE STARTING 03.25</b></h2></p>
+<br>
+
+<h2><a href="https://www.tickettailor.com/events/kingscollegelondoncentrefordigitalculture/2514502">⚇ Drawing Your Own Maps @ King's College London ⚇</a></h2>
+<p><b>Location: King's College London, Strand Campus, REACH Space, London</b></p>
+<p><b>Date: 4th December</b></p>
+<p> I'll be working with Yanni Loukissas, Jonathan W.Y. Gray, Georgia Panagiotidou and more to run a mapping workshop based off Yanni's work!
+</p>
 <br>
 
 <h2><a href="https://peckhamdigital.org/">⚇ NOISY SPACES @ PECKHAM DIGITAL FESTIVAL ⚇</a></h2>

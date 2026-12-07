@@ -26,10 +26,6 @@ Her work uses pedagogy, open scoring and collective activations as a method to d
 
 <p><h2>upcoming</h2></p>
 
-<p><a href="https://www.tickettailor.com/events/kingscollegelondoncentrefordigitalculture/2514502">⚇ drawing your own maps @ kcl ⚇</a></p>
-<p><b>location: reach space, strand campus, ldn </b></p>
-<p><b>date: <mark>4th december</mark></b></p>
-
 <p><a href="https://www.are.na/editorial/introducing-the-are-na-annual-vol-8">⚇ are.na annual vol 8 ⚇</a></p>
 <p><b>location: <a href="https://store.are.na/products/are-na-annual-vol-8-score?variant=68385378828439">store.are.na</a>, online</b></p>
 <p><b>date: <mark>11th december</mark></b></p>
